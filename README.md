@@ -6,7 +6,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pt/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pt/header-light.svg">
-    <img alt="Lázaro Aparecido" src="./assets/pt/header-dark.svg" width="820">
+    <img alt="Lázaro Aparecido" src="./assets/pt/header-dark.svg" width="100%">
   </picture>
 </p>
 
@@ -34,15 +34,17 @@
 
 ---
 
-### Sobre
-
-* Estudante de Engenharia de Software e desenvolvedor backend na [Computação Brasil](https://computacaobrasil.com.br).
-
-* Gosto de tirar ideias do papel, seja em código ou hardware.
-
-### Contato
-
-<p>
-  <a href="https://instagram.com/lazaro.asantos" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=21262d&logoColor=white&style=for-the-badge" height="26" alt="Instagram" /></a>&nbsp;
-  <a href="mailto:lazsantos022@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=21262d&logoColor=white&style=for-the-badge" height="26" alt="Gmail" /></a>
-</p>
+<dl>
+  <dd>
+    <h3>Sobre</h3>
+    <ul>
+      <li>Estudante de Engenharia de Software e desenvolvedor backend na <a href="https://computacaobrasil.com.br">Computação Brasil</a>.</li>
+      <li>Gosto de tirar ideias do papel, seja em código ou hardware.</li>
+    </ul>
+    <h3>Contato</h3>
+    <p>
+      <a href="https://instagram.com/lazaro.asantos" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=21262d&logoColor=white&style=for-the-badge" height="26" alt="Instagram" /></a>&nbsp;
+      <a href="mailto:lazsantos022@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=21262d&logoColor=white&style=for-the-badge" height="26" alt="Gmail" /></a>
+    </p>
+  </dd>
+</dl>
