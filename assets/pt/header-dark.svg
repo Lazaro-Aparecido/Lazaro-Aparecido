@@ -37,7 +37,7 @@
     }
   </style>
 
-  <rect x="1" y="1" width="818" height="154" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="1" y="1" width="818" height="154" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
   <circle cx="40" cy="42" r="3.8" fill="#3fb950" />
   <text x="52" y="46" class="eyebrow">Engenharia de Software</text>
   <text x="34" y="94" class="title">Lázaro Aparecido</text>
